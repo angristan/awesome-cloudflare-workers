@@ -60,6 +60,7 @@ Open-source applications that use Workers as a core part of their architecture.
 - [Inkstone](https://github.com/shuaiplus/inkstone) - Self-hosted Markdown notebook using Workers, D1 full-text search, Durable Objects, R2 or KV attachments, and optional Workers AI semantic search.
 - [NodeCrypt](https://github.com/shuaiplus/nodecrypt) - End-to-end encrypted web chat using Workers and SQLite-backed Durable Objects as chat rooms.
 - [ChatGPT-Telegram-Workers](https://github.com/tbxark/ChatGPT-Telegram-Workers) - Telegram chatbot for multiple LLM providers using Workers and KV for state.
+- [HelpPuff](https://github.com/knowtific/helppuff) - Self-hosted AI chat widget for websites, with a knowledge base crawled from the site, live chat handover and a leads dashboard, using Workers, Workers AI, D1, Vectorize, KV, Durable Objects, Workflows, and optional R2.
 
 ## Frameworks and Adapters
 
