@@ -101,6 +101,7 @@ Open-source applications that use Workers as a core part of their architecture.
 - [render](https://github.com/kotx/render) - Deployable Worker that proxies and caches requests to an R2 bucket for public file serving.
 - [y-durableobjects](https://github.com/napolab/y-durableobjects) - Yjs real-time collaboration backend for Workers using Durable Objects with WebSocket hibernation.
 - [kysely-d1](https://github.com/aidenwallis/kysely-d1) - Kysely dialect for D1 that provides a type-safe SQL query builder on Workers.
+- [Cloudflare Edge Shield](https://github.com/pluginmd/cloudflare-edge-shield) - Multi-layer anti-scraping and spoofed-bot edge defense using Workers, 64-shard SQLite Durable Objects, Turnstile with SHA-256 PoW fallback, and `request.cf.verifiedBotCategory` to keep 0ms access for verified search and AI platform bots.
 
 ---
 
